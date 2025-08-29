@@ -704,35 +704,35 @@
 
 | image | name |
 |:-----:|:----:|
-| <img src="assets/pjsk_sticker/ws/rui/607.png" width="100" /> | 607 |
-| <img src="assets/pjsk_sticker/ws/rui/608.png" width="100" /> | 608 |
-| <img src="assets/pjsk_sticker/ws/rui/609.png" width="100" /> | 609 |
-| <img src="assets/pjsk_sticker/ws/rui/610.png" width="100" /> | 610 |
-| <img src="assets/pjsk_sticker/ws/rui/611.png" width="100" /> | 611 |
-| <img src="assets/pjsk_sticker/ws/rui/612.png" width="100" /> | 612 |
-| <img src="assets/pjsk_sticker/ws/rui/613.png" width="100" /> | 613 |
-| <img src="assets/pjsk_sticker/ws/rui/614.png" width="100" /> | 614 |
-| <img src="assets/pjsk_sticker/ws/rui/615.png" width="100" /> | 615 |
-| <img src="assets/pjsk_sticker/ws/rui/616.png" width="100" /> | 616 |
-| <img src="assets/pjsk_sticker/ws/rui/617.png" width="100" /> | 617 |
-| <img src="assets/pjsk_sticker/ws/rui/618.png" width="100" /> | 618 |
-| <img src="assets/pjsk_sticker/ws/rui/619.png" width="100" /> | 619 |
-| <img src="assets/pjsk_sticker/ws/rui/620.png" width="100" /> | 620 |
-| <img src="assets/pjsk_sticker/ws/rui/621.png" width="100" /> | 621 |
-| <img src="assets/pjsk_sticker/ws/rui/622.png" width="100" /> | 622 |
-| <img src="assets/pjsk_sticker/ws/rui/623.png" width="100" /> | 623 |
-| <img src="assets/pjsk_sticker/ws/rui/624.png" width="100" /> | 624 |
-| <img src="assets/pjsk_sticker/ws/rui/625.png" width="100" /> | 625 |
-| <img src="assets/pjsk_sticker/ws/rui/626.png" width="100" /> | 626 |
-| <img src="assets/pjsk_sticker/ws/rui/627.png" width="100" /> | 627 |
-| <img src="assets/pjsk_sticker/ws/rui/628.png" width="100" /> | 628 |
-| <img src="assets/pjsk_sticker/ws/rui/629.png" width="100" /> | 629 |
-| <img src="assets/pjsk_sticker/ws/rui/630.png" width="100" /> | 630 |
-| <img src="assets/pjsk_sticker/ws/rui/631.png" width="100" /> | 631 |
-| <img src="assets/pjsk_sticker/ws/rui/632.png" width="100" /> | 632 |
-| <img src="assets/pjsk_sticker/ws/rui/633.png" width="100" /> | 633 |
-| <img src="assets/pjsk_sticker/ws/rui/634.png" width="100" /> | 634 |
-| <img src="assets/pjsk_sticker/ws/rui/635.png" width="100" /> | 635 |
+| <img src="assets/pjsk_sticker/ws/rui/rui1.png" width="100" /> | rui1 |
+| <img src="assets/pjsk_sticker/ws/rui/rui10.png" width="100" /> | rui10 |
+| <img src="assets/pjsk_sticker/ws/rui/rui11.png" width="100" /> | rui11 |
+| <img src="assets/pjsk_sticker/ws/rui/rui12.png" width="100" /> | rui12 |
+| <img src="assets/pjsk_sticker/ws/rui/rui13.png" width="100" /> | rui13 |
+| <img src="assets/pjsk_sticker/ws/rui/rui14.png" width="100" /> | rui14 |
+| <img src="assets/pjsk_sticker/ws/rui/rui15.png" width="100" /> | rui15 |
+| <img src="assets/pjsk_sticker/ws/rui/rui16.png" width="100" /> | rui16 |
+| <img src="assets/pjsk_sticker/ws/rui/rui17.png" width="100" /> | rui17 |
+| <img src="assets/pjsk_sticker/ws/rui/rui18.png" width="100" /> | rui18 |
+| <img src="assets/pjsk_sticker/ws/rui/rui19.png" width="100" /> | rui19 |
+| <img src="assets/pjsk_sticker/ws/rui/rui2.png" width="100" /> | rui2 |
+| <img src="assets/pjsk_sticker/ws/rui/rui20.png" width="100" /> | rui20 |
+| <img src="assets/pjsk_sticker/ws/rui/rui21.png" width="100" /> | rui21 |
+| <img src="assets/pjsk_sticker/ws/rui/rui22.png" width="100" /> | rui22 |
+| <img src="assets/pjsk_sticker/ws/rui/rui23.png" width="100" /> | rui23 |
+| <img src="assets/pjsk_sticker/ws/rui/rui24.png" width="100" /> | rui24 |
+| <img src="assets/pjsk_sticker/ws/rui/rui25.png" width="100" /> | rui25 |
+| <img src="assets/pjsk_sticker/ws/rui/rui26.png" width="100" /> | rui26 |
+| <img src="assets/pjsk_sticker/ws/rui/rui27.png" width="100" /> | rui27 |
+| <img src="assets/pjsk_sticker/ws/rui/rui28.png" width="100" /> | rui28 |
+| <img src="assets/pjsk_sticker/ws/rui/rui29.png" width="100" /> | rui29 |
+| <img src="assets/pjsk_sticker/ws/rui/rui3.png" width="100" /> | rui3 |
+| <img src="assets/pjsk_sticker/ws/rui/rui4.png" width="100" /> | rui4 |
+| <img src="assets/pjsk_sticker/ws/rui/rui5.png" width="100" /> | rui5 |
+| <img src="assets/pjsk_sticker/ws/rui/rui6.png" width="100" /> | rui6 |
+| <img src="assets/pjsk_sticker/ws/rui/rui7.png" width="100" /> | rui7 |
+| <img src="assets/pjsk_sticker/ws/rui/rui8.png" width="100" /> | rui8 |
+| <img src="assets/pjsk_sticker/ws/rui/rui9.png" width="100" /> | rui9 |
 ## 25時、ナイトコードで。
 
 ### 宵崎奏
